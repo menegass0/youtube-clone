@@ -1,0 +1,28 @@
+[   
+    {
+        "id": 0,
+        "name": "Jaozin Farofa",
+        "image": "/channel.jpeg"
+    }
+    ,
+    {   
+        "id": 1,
+        "name": "Channel 1",
+        "image": "/subscribe_2.png"
+    },
+    {
+        "id": 2,
+        "name": "Figma",
+        "image": "/subscribe_3.png"
+    },
+    {
+        "id": 3,
+        "name": "Channel 2",
+        "image": "/subscribe_4.png"
+    },
+    {
+        "id": 4,
+        "name": "Channel 4",
+        "image": "/subscribe_5.png"
+    }
+]
